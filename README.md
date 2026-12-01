@@ -90,3 +90,7 @@ Once installed it opens full screen and works with no connection.
 
 - [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) — data format, plan format, caching, the server function
 - [docs/CHANGELOG.md](docs/CHANGELOG.md) — what changed and when
+
+---
+
+Project links, deploy and secrets at a glance: [docs/PROJECT.md](docs/PROJECT.md)
